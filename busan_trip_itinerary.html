@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🇰🇷 2026 釜山 6大5小 親子美食豪華團</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft JhengHei', 'PingFang TC', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .day-card {
+            background: white;
+            border-radius: 20px;
+            margin: 30px 0;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+        
+        .day-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .day-title {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            font-size: 1.8em;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(245, 87, 108, 0.3);
+        }
+        
+        .activity {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 12px;
+            border-left: 5px solid #667eea;
+            transition: all 0.3s ease;
+        }
+        
+        .activity:hover {
+            background: #e9ecef;
+            transform: translateX(5px);
+        }
+        
+        .activity-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .time {
+            background: #667eea;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-right: 15px;
+            font-size: 0.95em;
+        }
+        
+        .category {
+            font-size: 1.5em;
+            margin-right: 10px;
+        }
+        
+        .activity-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #2c3e50;
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .activity-details {
+            color: #555;
+            margin-top: 10px;
+            line-height: 1.8;
+            padding-left: 20px;
+        }
+        
+        .map-btn {
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 0.9em;
+            margin-top: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
+        }
+        
+        .map-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(17, 153, 142, 0.4);
+        }
+        
+        .highlight {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            padding: 3px 8px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .photo-item {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .photo-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .photo-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .activity-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .time {
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🇰🇷 2026 釜山 6大5小 親子美食豪華團</h1>
+        <p>5天4夜精選行程 | 美食 × 景點 × 親子樂園</p>
+        <p style="margin-top: 15px; font-size: 1.1em; opacity: 0.95;">✨ 天厚旅遊 精心規劃 ✨</p>
+    </div>
+    
+    <div class="container">
+        <!-- Day 1 -->
+        <div class="day-card">
+            <div class="day-title">Day 1：5/15 (五) 抵達與經典開胃</div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">19:00</span>
+                    <span class="category">🚗</span>
+                    <span class="activity-title">抵達金海機場 (PUS)</span>
+                </div>
+                <div class="activity-details">
+                    包車前往西面 (車程約 30 分鐘)
+                    <button class="map-btn" onclick="openMap('金海國際機場')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">20:00</span>
+                    <span class="category">🏨</span>
+                    <span class="activity-title">入住飯店</span>
+                </div>
+                <div class="activity-details">
+                    <span class="highlight">Seomyeon Denbasta Central Hotel</span> (放行李)
+                    <button class="map-btn" onclick="openMap('Seomyeon Denbasta Central Hotel Busan')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">21:00</span>
+                    <span class="category">🍽️</span>
+                    <span class="activity-title">晚餐：松亭三代豬肉湯飯</span>
+                </div>
+                <div class="activity-details">
+                    (송정3대국밥) 西面湯飯街老店，24H營業，湯濃不腥，適合小孩
+                    <button class="map-btn" onclick="openMap('송정3대국밥 서면점 부산')">📍 查看地圖</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Day 2 -->
+        <div class="day-card">
+            <div class="day-title">Day 2：5/16 (六) 松島海上纜車與影島探險</div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">09:00</span>
+                    <span class="category">🚗</span>
+                    <span class="activity-title">西面飯店出發 → 松島</span>
+                </div>
+                <div class="activity-details">
+                    包車前往「松島海水浴場」(車程約 25 分鐘)
+                    <button class="map-btn" onclick="openMap('松島海水浴場 부산')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">09:30</span>
+                    <span class="category">🎡</span>
+                    <span class="activity-title">松島天空步道 (Cloud Trails)</span>
+                </div>
+                <div class="activity-details">
+                    <span class="highlight">[免費景點]</span> 在海上蜿蜒的透明步道，海風很舒服，適合全家合照
+                    <button class="map-btn" onclick="openMap('송도구름산책로 부산')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">10:30</span>
+                    <span class="category">🎡</span>
+                    <span class="activity-title">松島海上纜車 (Busan Air Cruise)</span>
+                </div>
+                <div class="activity-details">
+                    搭乘纜車飛越海洋 (約10-15分鐘)。敢挑戰的可以搭水晶車廂(底部透明)
+                    <button class="map-btn" onclick="openMap('부산 송도 해상케이블카')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">11:00</span>
+                    <span class="category">🎡</span>
+                    <span class="activity-title">岩南公園 (恐龍冒險)</span>
+                </div>
+                <div class="activity-details">
+                    纜車下車處就是公園，有許多巨大的動態恐龍模型，小孩放電區
+                    <button class="map-btn" onclick="openMap('암남공원 부산')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">12:30</span>
+                    <span class="category">🍽️</span>
+                    <span class="activity-title">午餐：明星一隻雞</span>
+                </div>
+                <div class="activity-details">
+                    (명성닭한마리) 影島名店，清甜雞湯補元氣
+                    <button class="map-btn" onclick="openMap('명성닭한마리 영도')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">14:00</span>
+                    <span class="category">🎡</span>
+                    <span class="activity-title">白淺灘文化村 (海景咖啡)</span>
+                </div>
+                <div class="activity-details">
+                    建議在入口處找海景咖啡廳 (如 Aether) 休息拍照
+                    <button class="map-btn" onclick="openMap('흰여울문화마을 부산')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">15:30</span>
+                    <span class="category">🎡</span>
+                    <span class="activity-title">南浦洞 / BIFF 廣場</span>
+                </div>
+                <div class="activity-details">
+                    逛街購物、吃黑糖餅
+                    <button class="map-btn" onclick="openMap('BIFF 광장 남포동')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">18:00</span>
+                    <span class="category">🍽️</span>
+                    <span class="activity-title">晚餐：螞蟻家 辣炒章魚</span>
+                </div>
+                <div class="activity-details">
+                    (개미집 서면점) 大人吃辣鍋，小孩吃不辣炒牛肉
+                    <button class="map-btn" onclick="openMap('개미집 서면점 부산')">📍 查看地圖</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Day 3 -->
+        <div class="day-card">
+            <div class="day-title">Day 3：5/17 (日) 斜坡滑車與汗蒸幕</div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">09:00</span>
+                    <span class="category">🚗</span>
+                    <span class="activity-title">飯店出發 → 奧西利亞</span>
+                </div>
+                <div class="activity-details">
+                    預計車程 40 分鐘
+                    <button class="map-btn" onclick="openMap('Skyline Luge Busan')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">10:00</span>
+                    <span class="category">🎡</span>
+                    <span class="activity-title">Skyline Luge 斜坡滑車</span>
+                </div>
+                <div class="activity-details">
+                    <span class="highlight">[通行證啟用]</span> 搭纜車上山、滑車下山 (含2次)。小孩需 85cm 以上才能共乘
+                    <button class="map-btn" onclick="openMap('Skyline Luge Busan')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">12:00</span>
+                    <span class="category">🍽️</span>
+                    <span class="activity-title">午餐：樂天 Premium Outlet</span>
+                </div>
+                <div class="activity-details">
+                    就在滑車對面，選擇多樣，順便逛街
+                    <button class="map-btn" onclick="openMap('롯데프리미엄아울렛 동부산점')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">14:30</span>
+                    <span class="category">🎡</span>
+                    <span class="activity-title">Club D Oasis (汗蒸幕/水樂園)</span>
+                </div>
+                <div class="activity-details">
+                    <span class="highlight">[通行證使用]</span> 有充裕的 3 小時！盡情玩水、泡湯、烤背
+                    <button class="map-btn" onclick="openMap('Club D Oasis Busan LCT')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">18:00</span>
+                    <span class="category">🍽️</span>
+                    <span class="activity-title">晚餐：味藏王鹽烤肉</span>
+                </div>
+                <div class="activity-details">
+                    (맛찬들왕소금구이) 3.5cm厚切豬五花，專人代烤
+                    <button class="map-btn" onclick="openMap('맛찬들왕소금구이 서면')">📍 查看地圖</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Day 4 -->
+        <div class="day-card">
+            <div class="day-title">Day 4：5/18 (一) 度假模式與海雲台盛宴</div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">09:00</span>
+                    <span class="category">🚗</span>
+                    <span class="activity-title">退房 → 包車前往海雲台</span>
+                </div>
+                <div class="activity-details">
+                    預計車程 30 分鐘
+                    <button class="map-btn" onclick="openMap('해운대 부산')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">09:40</span>
+                    <span class="category">🏨</span>
+                    <span class="activity-title">入住：Kolon Seacloud Hotel</span>
+                </div>
+                <div class="activity-details">
+                    寄放行李
+                    <button class="map-btn" onclick="openMap('Kolon Seacloud Hotel 해운대')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">10:00</span>
+                    <span class="category">🎡</span>
+                    <span class="activity-title">海雲台沙灘散步</span>
+                </div>
+                <div class="activity-details">
+                    享受早晨較少人的海灘時光
+                    <button class="map-btn" onclick="openMap('해운대해수욕장')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">12:00</span>
+                    <span class="category">🍽️</span>
+                    <span class="activity-title">午餐：海雲台 伽耶小麥冷麵</span>
+                </div>
+                <div class="activity-details">
+                    (가야밀면) 酸甜冰涼冷麵配蒸餃，夏天消暑必吃
+                    <button class="map-btn" onclick="openMap('가야밀면 해운대')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">15:00</span>
+                    <span class="category">🎡</span>
+                    <span class="activity-title">天空膠囊列車 (Sky Capsule)</span>
+                </div>
+                <div class="activity-details">
+                    <span class="highlight">[務必預約]</span> 尾浦 -> 青沙浦，30分鐘私人海景時光
+                    <button class="map-btn" onclick="openMap('해운대 블루라인파크 미포')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">16:00</span>
+                    <span class="category">🎡</span>
+                    <span class="activity-title">青沙浦 / 釜山水族館</span>
+                </div>
+                <div class="activity-details">
+                    視體力決定逛青沙浦或回海雲台逛水族館 (Sea Life)
+                    <button class="map-btn" onclick="openMap('청사포 부산')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">18:00</span>
+                    <span class="category">🍽️</span>
+                    <span class="activity-title">晚餐：海雲台名品韓牛</span>
+                </div>
+                <div class="activity-details">
+                    (해운대일품한우) 頂級韓牛，有包廂，適合親子團慶祝最後一晚
+                    <button class="map-btn" onclick="openMap('해운대일품한우')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">20:00</span>
+                    <span class="category">🎡</span>
+                    <span class="activity-title">海雲台傳統市場</span>
+                </div>
+                <div class="activity-details">
+                    買糖葫蘆、炸物當宵夜
+                    <button class="map-btn" onclick="openMap('해운대전통시장')">📍 查看地圖</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Day 5 -->
+        <div class="day-card">
+            <div class="day-title">Day 5：5/19 (二) 晨間海味與返家</div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">07:30</span>
+                    <span class="category">🍽️</span>
+                    <span class="activity-title">早餐：錦繡河豚湯</span>
+                </div>
+                <div class="activity-details">
+                    (금수복국) 韓國第一家河豚湯，清爽解酒暖胃，24H營業
+                    <button class="map-btn" onclick="openMap('금수복국 부산')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">09:00</span>
+                    <span class="category">🚗</span>
+                    <span class="activity-title">飯店出發 → 金海機場 (PUS)</span>
+                </div>
+                <div class="activity-details">
+                    預計車程 40 分鐘，提早出發辦理退稅
+                    <button class="map-btn" onclick="openMap('김해국제공항')">📍 查看地圖</button>
+                </div>
+            </div>
+            
+            <div class="activity">
+                <div class="activity-header">
+                    <span class="time">12:15</span>
+                    <span class="category">✈️</span>
+                    <span class="activity-title">搭機返台 (CI189)</span>
+                </div>
+                <div class="activity-details">
+                    快樂賦歸 🏠
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p>🌟 祝旅途愉快！Bon Voyage! 🌟</p>
+        <p style="margin-top: 10px; opacity: 0.8;">2026 釜山親子美食豪華團 | 6大5小精選行程</p>
+        <p style="margin-top: 15px; font-size: 1.1em; font-weight: bold;">主辦單位：天厚旅遊</p>
+    </div>
+    
+    <script>
+        function openMap(location) {
+            const url = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
